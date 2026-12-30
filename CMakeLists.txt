@@ -12,7 +12,7 @@ endif()
 # Find standard SFML components
 find_package(SFML 2.5 COMPONENTS graphics window system network audio REQUIRED)
 
-set(RESOURCE_FILES "arial.ttf")
+set(RESOURCE_FILES "LiberationSans-Regular.ttf" "LiberationSans-LICENSE.txt")
 
 if(APPLE)
     # Mac Build Instructions
